@@ -26,27 +26,28 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=69c4b1bb" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
     <script src="../_static/documentation_options.js?v=6aee1ebc"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
     <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'pages/api_index';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://datashuttle.neuroinformatics.dev/latest/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -109,7 +110,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -228,14 +229,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -281,7 +282,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -295,7 +296,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -379,14 +380,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -469,7 +470,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">API Reference</span></li>
@@ -612,13 +613,13 @@ then folders are created.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>]</span>) – Whether to make the folders within <cite>rawdata</cite> or
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>]</span>) – Whether to make the folders within <cite>rawdata</cite> or
 <cite>derivatives</cite>.</p></li>
 <li><p><strong>sub_names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>]</span>) – subject name / list of subject names to make
 within the top-level project folder
 (if not already, these will be prefixed with
 “sub-“)</p></li>
-<li><p><strong>ses_names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>] | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – session name / list of session names.
+<li><p><strong>ses_names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>] | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – session name / list of session names.
 (if not already, these will be prefixed with
 “ses-“). If no session is provided, no session-level
 folders are made.</p></li>
@@ -675,7 +676,7 @@ e.g. sub-001_&#64;DATE&#64; will generate sub-001_date-20220101 (on the 1st janu
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>]</span>) – The top-level folder (e.g. <cite>“rawdata”</cite>, <cite>“derivatives”</cite>) to transfer within.</p></li>
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>]</span>) – The top-level folder (e.g. <cite>“rawdata”</cite>, <cite>“derivatives”</cite>) to transfer within.</p></li>
 <li><p><strong>sub_names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></span>) – A subject name / list of subject names. These must
 be prefixed with <code class="docutils literal notranslate"><span class="pre">&quot;sub-&quot;</span></code>, or the prefix will be
 automatically added. <code class="docutils literal notranslate"><span class="pre">&quot;&#64;*&#64;&quot;</span></code> can be used as a wildcard.
@@ -685,7 +686,7 @@ datatype folder to upload.</p></li>
 sub_names but requiring a <code class="docutils literal notranslate"><span class="pre">&quot;ses-&quot;</span></code> prefix.</p></li>
 <li><p><strong>datatype</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>] | <code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – The (broad or narrow) NeuroBlueprint datatypes to transfer.
 If <code class="docutils literal notranslate"><span class="pre">&quot;all&quot;</span></code>, any broad or narrow datatype folder will be transferred.</p></li>
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -714,7 +715,7 @@ errors will be printed alongside the Rclone logs.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>]</span>) – The top-level folder (e.g. <cite>“rawdata”</cite>, <cite>“derivatives”</cite>) to transfer within.</p></li>
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>]</span>) – The top-level folder (e.g. <cite>“rawdata”</cite>, <cite>“derivatives”</cite>) to transfer within.</p></li>
 <li><p><strong>sub_names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></span>) – A subject name / list of subject names. These must
 be prefixed with <code class="docutils literal notranslate"><span class="pre">&quot;sub-&quot;</span></code>, or the prefix will be
 automatically added. <code class="docutils literal notranslate"><span class="pre">&quot;&#64;*&#64;&quot;</span></code> can be used as a wildcard.
@@ -724,7 +725,7 @@ datatype folder to upload.</p></li>
 sub_names but requiring a <code class="docutils literal notranslate"><span class="pre">&quot;ses-&quot;</span></code> prefix.</p></li>
 <li><p><strong>datatype</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">List</span></code>[<code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code>] | <code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – The (broad or narrow) NeuroBlueprint datatypes to transfer.
 If <code class="docutils literal notranslate"><span class="pre">&quot;all&quot;</span></code>, any broad or narrow datatype folder will be transferred.</p></li>
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -753,7 +754,7 @@ errors will be printed alongside the Rclone logs.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -777,7 +778,7 @@ transfer was taking place, but no files will be moved.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -801,7 +802,7 @@ transfer was taking place, but no files will be moved.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -825,7 +826,7 @@ transfer was taking place, but no files will be moved..</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -850,7 +851,7 @@ transfer was taking place, but no files will be moved.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -875,7 +876,7 @@ transfer was taking place, but no files will be moved.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -903,7 +904,7 @@ all files in the folder (“*”) or all files and sub-folders (“**”).</p>
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></span>) – a string containing the full filepath.</p></li>
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -932,7 +933,7 @@ and sub-folders (“**”).</p>
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>filepath</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></span>) – a string containing the full filepath.</p></li>
-<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'never'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_source_newer'</span></code>, <code class="docutils literal notranslate"><span class="pre">'if_different'</span></code>, <code class="docutils literal notranslate"><span class="pre">'always'</span></code>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
+<li><p><strong>overwrite_existing_files</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'never'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_source_newer'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'if_different'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'always'</span></span></code></span>]</span>) – If <code class="docutils literal notranslate"><span class="pre">&quot;never&quot;</span></code> files on target will never be overwritten by source.
 If <code class="docutils literal notranslate"><span class="pre">&quot;if_source_newer&quot;</span></code> files on target will only be overwritten
 by files on source with newer creation / modification datetime.
 IF <code class="docutils literal notranslate"><span class="pre">&quot;if_different&quot;</span></code>, target will always be overwritten if the
@@ -964,7 +965,7 @@ will be setup.</p>
 <p>Do not log this method, too high a risk of logging secrets.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -984,7 +985,7 @@ opens up a browser if the user confirmed access to a browser.</p>
 <p>Do not log this method, too high a risk of logging secrets.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -999,7 +1000,7 @@ opens up a browser if the user confirmed access to a browser.</p>
 <p>Do not log this method, too high a risk of logging secrets.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1010,7 +1011,7 @@ opens up a browser if the user confirmed access to a browser.</p>
 <dd><p>Encrypt the rclone config file for the central connection.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1021,7 +1022,7 @@ opens up a browser if the user confirmed access to a browser.</p>
 <dd><p>Unencrypt the rclone config file for the central connection.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1041,7 +1042,7 @@ full path to the saved config file.</p>
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>local_path</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – path to project folder on local machine</p></li>
-<li><p><strong>central_path</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Filepath to central project.
+<li><p><strong>central_path</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – Filepath to central project.
 If this is local (i.e. <code class="docutils literal notranslate"><span class="pre">connection_method</span> <span class="pre">=</span> <span class="pre">&quot;local_filesystem&quot;</span></code>),
 this is the full path on the local filesystem
 Otherwise, if this is via ssh (i.e. <code class="docutils literal notranslate"><span class="pre">connection</span> <span class="pre">method</span> <span class="pre">=</span> <span class="pre">&quot;ssh&quot;</span></code>),
@@ -1049,29 +1050,29 @@ this is the path to the project folder on central machine.
 This should be a full path to central folder i.e. this cannot
 include ~ home folder syntax, must contain the full path
 (e.g. <code class="docutils literal notranslate"><span class="pre">/nfs/nhome/live/jziminski</span></code>)</p></li>
-<li><p><strong>connection_method</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'ssh'</span></code>, <code class="docutils literal notranslate"><span class="pre">'local_filesystem'</span></code>, <code class="docutils literal notranslate"><span class="pre">'gdrive'</span></code>, <code class="docutils literal notranslate"><span class="pre">'aws'</span></code>, <code class="docutils literal notranslate"><span class="pre">'local_only'</span></code>] | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The method used to connect to the central project filesystem,
+<li><p><strong>connection_method</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'ssh'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'local_filesystem'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'gdrive'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'aws'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'local_only'</span></span></code></span>] | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The method used to connect to the central project filesystem,
 <code class="docutils literal notranslate"><span class="pre">None</span></code> is an alias for <code class="docutils literal notranslate"><span class="pre">&quot;local_only&quot;</span></code>.
 e.g. <code class="docutils literal notranslate"><span class="pre">&quot;local_filesystem&quot;</span></code> (e.g. mounted drive) or <code class="docutils literal notranslate"><span class="pre">&quot;ssh&quot;</span></code></p></li>
-<li><p><strong>central_host_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – server address for central host for ssh connection
+<li><p><strong>central_host_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – server address for central host for ssh connection
 e.g. <code class="docutils literal notranslate"><span class="pre">&quot;ssh.swc.ucl.ac.uk&quot;</span></code></p></li>
-<li><p><strong>central_host_username</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – username for which to log in to central host.
+<li><p><strong>central_host_username</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – username for which to log in to central host.
 e.g. <code class="docutils literal notranslate"><span class="pre">&quot;jziminski&quot;</span></code></p></li>
-<li><p><strong>gdrive_client_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The client ID used to authenticate with the Google Drive API via OAuth 2.0.
+<li><p><strong>gdrive_client_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The client ID used to authenticate with the Google Drive API via OAuth 2.0.
 This is obtained from the Google Cloud Console when setting up API credentials.
 e.g. “1234567890-abc123def456.apps.googleusercontent.com”</p></li>
-<li><p><strong>gdrive_root_folder_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The folder ID for the Google Drive folder to connect to. This can be copied
+<li><p><strong>gdrive_root_folder_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The folder ID for the Google Drive folder to connect to. This can be copied
 directly from your browser when on the folder in Google Drive.
 e.g. 1eoAnopd2ZHOd87LgiPtgViFE7u3R9sSw</p></li>
-<li><p><strong>aws_access_key_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The AWS access key ID used to authenticate requests to AWS services.
+<li><p><strong>aws_access_key_id</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The AWS access key ID used to authenticate requests to AWS services.
 This is part of your AWS credentials and can be generated via the AWS IAM console.
 e.g. “AKIAIOSFODNN7EXAMPLE”</p></li>
-<li><p><strong>aws_region</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The AWS region in which your resources are located.
+<li><p><strong>aws_region</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The AWS region in which your resources are located.
 This determines the data center your requests are routed to.
 e.g. “us-west-2”</p></li>
 </ul>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
-<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1088,7 +1089,7 @@ settings to update. For example,
 will update the <code class="docutils literal notranslate"><span class="pre">connection_method</span></code> and <code class="docutils literal notranslate"><span class="pre">central_path</span></code> settings.</p>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
-<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1191,7 +1192,7 @@ that contain valid config.yaml files.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>]</span>) – The top-level folder, “rawdata” or “derivatives”.</p></li>
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>]</span>) – The top-level folder, “rawdata” or “derivatives”.</p></li>
 <li><p><strong>return_with_prefix</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <cite>True</cite>, return the subject with the “sub-” prefix.</p></li>
 <li><p><strong>include_central</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <cite>False, only get names from `local_path</cite>, otherwise from
 <cite>local_path</cite> and <cite>central_path</cite>. If in local-project mode,
@@ -1200,6 +1201,9 @@ this flag is ignored.</p></li>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
 <dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The next subject ID.</p>
 </dd>
 </dl>
 </dd></dl>
@@ -1211,7 +1215,7 @@ this flag is ignored.</p></li>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>]</span>) – The top-level folder, “rawdata” or “derivatives”.</p></li>
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>]</span>) – The top-level folder, “rawdata” or “derivatives”.</p></li>
 <li><p><strong>sub</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span>) – Name of the subject to find the next session of.</p></li>
 <li><p><strong>return_with_prefix</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <cite>True</cite>, return with the “ses-” prefix.</p></li>
 <li><p><strong>include_central</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <code class="docutils literal notranslate"><span class="pre">False</span></code>, only get names from <code class="docutils literal notranslate"><span class="pre">local_path</span></code>, otherwise from
@@ -1221,6 +1225,9 @@ this flag is ignored.</p></li>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
 <dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></span></p>
+</dd>
+<dt class="field-odd">Returns<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The next session ID.</p>
 </dd>
 </dl>
 </dd></dl>
@@ -1267,7 +1274,7 @@ where <code class="docutils literal notranslate"><span class="pre">&quot;sub&quo
 names respectively are validated against.</p>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
-<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1278,7 +1285,7 @@ names respectively are validated against.</p>
 <dd><p>Print the current configs to the terminal.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
-<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-odd"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1292,9 +1299,9 @@ ensure there are no NeuroBlueprint formatting issues.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>] | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – Folder to check, either <code class="docutils literal notranslate"><span class="pre">&quot;rawdata&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;derivatives&quot;</span></code>. If <code class="docutils literal notranslate"><span class="pre">None</span></code>,
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>] | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – Folder to check, either <code class="docutils literal notranslate"><span class="pre">&quot;rawdata&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;derivatives&quot;</span></code>. If <code class="docutils literal notranslate"><span class="pre">None</span></code>,
 will check both folders.</p></li>
-<li><p><strong>display_mode</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'error'</span></code>, <code class="docutils literal notranslate"><span class="pre">'warn'</span></code>, <code class="docutils literal notranslate"><span class="pre">'print'</span></code>]</span>) – The validation issues are displayed as <code class="docutils literal notranslate"><span class="pre">&quot;error&quot;</span></code> (raise error)
+<li><p><strong>display_mode</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'error'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'warn'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'print'</span></span></code></span>]</span>) – The validation issues are displayed as <code class="docutils literal notranslate"><span class="pre">&quot;error&quot;</span></code> (raise error)
 <code class="docutils literal notranslate"><span class="pre">&quot;warn&quot;</span></code> (show warning) or <code class="docutils literal notranslate"><span class="pre">&quot;print&quot;</span></code></p></li>
 <li><p><strong>include_central</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <code class="docutils literal notranslate"><span class="pre">False</span></code>, only the local project is validated. Otherwise, both
 local and central projects are validated. If in local-project mode,
@@ -1335,7 +1342,7 @@ This method will print the formatted list of names.</p>
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>names</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></span>) – A string or list of subject or session names.</p></li>
-<li><p><strong>prefix</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'sub'</span></code>, <code class="docutils literal notranslate"><span class="pre">'ses'</span></code>]</span>) – The relevant subject or session prefix,
+<li><p><strong>prefix</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'sub'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'ses'</span></span></code></span>]</span>) – The relevant subject or session prefix,
 e.g. <code class="docutils literal notranslate"><span class="pre">&quot;sub-&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">&quot;ses-&quot;</span></code></p></li>
 <li><p><strong>allow_letters_in_sub_ses_values</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – <p>If <cite>True</cite>, any alphanumeric character are allowed for the values associated
 with sub- or ses-  keys. Otherwise, values must be integer
@@ -1347,7 +1354,7 @@ and the following additional checks are performed:</p>
 </ul>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
-<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span></p>
+<dd class="field-even"><p><span class="sphinx_autodoc_typehints-type"><span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span></p>
 </dd>
 </dl>
 </dd></dl>
@@ -1363,9 +1370,9 @@ and the following additional checks are performed:</p>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>project_path</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code> | <code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></span>) – Path to the project to validate. Must include the project
 name, and hold a “rawdata” or “derivatives” folder.</p></li>
-<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'rawdata'</span></code>, <code class="docutils literal notranslate"><span class="pre">'derivatives'</span></code>] | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – The top-level folder (“rawdata” or “derivatives”) to
+<li><p><strong>top_level_folder</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'rawdata'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'derivatives'</span></span></code></span>] | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – The top-level folder (“rawdata” or “derivatives”) to
 perform validation. If <cite>None</cite>, both are checked.</p></li>
-<li><p><strong>display_mode</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<code class="docutils literal notranslate"><span class="pre">'error'</span></code>, <code class="docutils literal notranslate"><span class="pre">'warn'</span></code>, <code class="docutils literal notranslate"><span class="pre">'print'</span></code>]</span>) – The validation issues are displayed as <code class="docutils literal notranslate"><span class="pre">&quot;error&quot;</span></code> (raise error),
+<li><p><strong>display_mode</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-data docutils literal notranslate"><span class="pre">Literal</span></code>[<span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'error'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'warn'</span></span></code></span>, <span class="highlight sphinx_autodoc_typehints-value"><code class="docutils literal notranslate"><span class="s1"><span class="pre">'print'</span></span></code></span>]</span>) – The validation issues are displayed as <code class="docutils literal notranslate"><span class="pre">&quot;error&quot;</span></code> (raise error),
 <code class="docutils literal notranslate"><span class="pre">&quot;warn&quot;</span></code> (show warning), or <code class="docutils literal notranslate"><span class="pre">&quot;print&quot;</span></code>.</p></li>
 <li><p><strong>strict_mode</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – If <code class="docutils literal notranslate"><span class="pre">True</span></code>, only allow NeuroBlueprint-formatted folders to exist in
 the project. By default, non-NeuroBlueprint folders (e.g. a folder
@@ -1373,7 +1380,7 @@ called ‘my_stuff’ in the ‘rawdata’) are allowed, and only folders
 starting with sub- or ses- prefix are checked. In <cite>Strict Mode</cite>,
 any folder not prefixed with sub-, ses- or a valid datatype will
 raise a validation issue.</p></li>
-<li><p><strong>validation_templates</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code> | <code class="xref py py-obj docutils literal notranslate"><span class="pre">None</span></code></span>) – A dictionary of templates for subject and session name
+<li><p><strong>validation_templates</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">Dict</span></code> | <span class="highlight sphinx_autodoc_typehints-value"><code class="xref py py-obj docutils literal notranslate"><span class="kc"><span class="pre">None</span></span></code></span></span>) – A dictionary of templates for subject and session name
 to validate against. See <code class="docutils literal notranslate"><span class="pre">DataShuttle.set_validation_templates()</span></code>
 for details.</p></li>
 <li><p><strong>allow_letters_in_sub_ses_values</strong> (<span class="sphinx_autodoc_typehints-type"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></span>) – <p>If <cite>True</cite>, any alphanumeric character are allowed for the values associated
@@ -1407,7 +1414,7 @@ and the following additional checks are performed:</p>
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -1473,8 +1480,8 @@ and the following additional checks are performed:</p>
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1482,13 +1489,13 @@ and the following additional checks are performed:</p>
     <div class="footer-items__start">
       
         <div class="footer-item"><p class="sphinx-version">
-Created using <a href="https://sphinx-doc.org/">Sphinx</a> 9.1.0.
+Created using <a href="https://sphinx-doc.org/">Sphinx</a> 9.2.0.
 <br/>
 </p>
 <p class="theme-version">
 Built with the
 <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a>
-0.23.0.
+0.24.0.
 </p></div>
       
     </div>

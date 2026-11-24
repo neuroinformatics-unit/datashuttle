@@ -26,27 +26,28 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=18bd87630a240e9c25be" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx_autodoc_typehints.css?v=057ac668" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/custom.css?v=69c4b1bb" />
   
   <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
 
     <script src="../../_static/documentation_options.js?v=6aee1ebc"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
-    <script src="../../_static/design-tabs.js?v=f930bc37"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'pages/user_guides/set-up-a-project';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.23.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://datashuttle.neuroinformatics.dev/latest/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'dev';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -110,7 +111,7 @@
   
     <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
 <div class="bd-header__inner bd-page-width">
-  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
     <span class="fa-solid fa-bars"></span>
   </button>
   
@@ -229,14 +230,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
       
@@ -282,7 +283,7 @@
   
 
   
-    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
       <span class="fa-solid fa-outdent"></span>
     </button>
   
@@ -296,7 +297,7 @@
       
       
       
-      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
       <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
@@ -380,14 +381,14 @@
 
 <div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
   <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
-    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
   </button>
   <ul class="dropdown-menu dropdown-menu-end">
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
-    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
   </ul>
 </div></div>
         
@@ -483,7 +484,7 @@
     
     <li class="breadcrumb-item breadcrumb-home">
       <a href="../../index.html" class="nav-link" aria-label="Home">
-        <i class="fa-solid fa-home"></i>
+        <i class="fa-solid fa-house"></i>
       </a>
     </li>
     
@@ -516,8 +517,8 @@ only minimal configuration to get started.</p>
 visit the <a class="reference internal" href="#set-up-a-project-for-transfer"><span class="std std-ref">Set up a project for transfer</span></a> section.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-0" name="sd-tab-set-0" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-0">
-Graphical Interface</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-0-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-0">
+Graphical Interface</label><div class="sd-tab-content docutils" id="sd-tab-item-0-content">
 <p>Selecting <code class="docutils literal notranslate"><span class="pre">Make</span> <span class="pre">New</span> <span class="pre">Project</span></code> will take you to the project set up screen.</p>
 <p>Enter the name of your project, the path to your project folder and
 select <code class="docutils literal notranslate"><span class="pre">No</span> <span class="pre">connection</span> <span class="pre">(local</span> <span class="pre">only)</span></code> (note that the <code class="docutils literal notranslate"><span class="pre">Central</span> <span class="pre">Path</span></code> option
@@ -534,8 +535,8 @@ will be disabled).</p>
 </a>
 </div>
 <input id="sd-tab-item-1" name="sd-tab-set-0" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-1">
-Python API</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-1-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-1">
+Python API</label><div class="sd-tab-content docutils" id="sd-tab-item-1-content">
 <p>First, import <code class="docutils literal notranslate"><span class="pre">datashuttle</span></code> and set up a project with the <code class="docutils literal notranslate"><span class="pre">project_name</span></code>.
 If a project already exists, this should match the project folder name (i.e. the level above <code class="docutils literal notranslate"><span class="pre">rawdata</span></code>).</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">datashuttle</span><span class="w"> </span><span class="kn">import</span> <span class="n">DataShuttle</span>
@@ -585,8 +586,8 @@ or
 <a class="reference internal" href="#new-project-gdrive"><span class="std std-ref">Google Drive</span></a>.</p>
 <p>If you are unsure of your connection method, speak to your lab administrator
 or IT department.</p>
-<section id="connecting-to-central-storage-through-a-mounted-drive">
-<span id="new-project-mounted-drive"></span><h3>Connecting to central storage through a mounted drive<a class="headerlink" href="#connecting-to-central-storage-through-a-mounted-drive" title="Link to this heading">#</a></h3>
+<section id="new-project-mounted-drive">
+<span id="connecting-to-central-storage-through-a-mounted-drive"></span><h3>Connecting to central storage through a mounted drive<a class="headerlink" href="#new-project-mounted-drive" title="Link to this heading">#</a></h3>
 <p>In this case, the central storage machine is mounted as a drive
 on the local machine.</p>
 <p>We simply need to set the <strong>central path</strong> as the path to
@@ -606,8 +607,8 @@ You may pass the central path without the <strong>project name</strong>,
 </div>
 </details><div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-2" name="sd-tab-set-1" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-2">
-Graphical Interface</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-2-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-2">
+Graphical Interface</label><div class="sd-tab-content docutils" id="sd-tab-item-2-content">
 <p>First, click the <code class="docutils literal notranslate"><span class="pre">Make</span> <span class="pre">New</span> <span class="pre">Project</span></code> button from the launch page.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">Make</span> <span class="pre">New</span> <span class="pre">Project</span></code> screen will be displayed:</p>
 <a class="only-dark reference internal image-reference" href="../../_images/tutorial-1-make-screen-local-filesystem-dark.png"><img alt="../../_images/tutorial-1-make-screen-local-filesystem-dark.png" class="align-center only-dark" src="../../_images/tutorial-1-make-screen-local-filesystem-dark.png" style="width: 900px;" />
@@ -626,8 +627,8 @@ You can then navigate to the <code class="docutils literal notranslate"><span cl
 <code class="docutils literal notranslate"><span class="pre">Go</span> <span class="pre">To</span> <span class="pre">Project</span> <span class="pre">Screen</span></code> button that appears.</p>
 </div>
 <input id="sd-tab-item-3" name="sd-tab-set-1" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-3">
-Python API</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-3-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-3">
+Python API</label><div class="sd-tab-content docutils" id="sd-tab-item-3-content">
 <p>We will first import the <code class="docutils literal notranslate"><span class="pre">DataShuttle</span></code> class and initialise
 it with the <code class="docutils literal notranslate"><span class="pre">project_name</span></code>:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">datashuttle</span><span class="w"> </span><span class="kn">import</span> <span class="n">DataShuttle</span>
@@ -648,8 +649,8 @@ project with the desired <strong>local path</strong>, <strong>central path</stro
 </div>
 </div>
 </section>
-<section id="connecting-to-central-storage-through-ssh">
-<span id="new-project-ssh"></span><h3>Connecting to central storage through SSH<a class="headerlink" href="#connecting-to-central-storage-through-ssh" title="Link to this heading">#</a></h3>
+<section id="new-project-ssh">
+<span id="connecting-to-central-storage-through-ssh"></span><h3>Connecting to central storage through SSH<a class="headerlink" href="#new-project-ssh" title="Link to this heading">#</a></h3>
 <p>A common method of connecting to a central server is by using <a class="reference external" href="https://www.ssh.com/academy/ssh/protocol">SSH</a>.</p>
 <p>The following details must be set in the project configs prior to setting up the connection:</p>
 <ol class="arabic simple">
@@ -678,8 +679,8 @@ the <strong>project name</strong>, it will be automatically included.</p>
 </div>
 </details><div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-4" name="sd-tab-set-2" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-4">
-Graphical Interface</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-4-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-4">
+Graphical Interface</label><div class="sd-tab-content docutils" id="sd-tab-item-4-content">
 <a class="only-dark reference internal image-reference" href="../../_images/how-to-create-project-ssh-dark.png"><img alt="../../_images/how-to-create-project-ssh-dark.png" class="align-center only-dark" src="../../_images/how-to-create-project-ssh-dark.png" style="width: 900px;" />
 </a>
 <a class="only-light reference internal image-reference" href="../../_images/how-to-create-project-ssh-light.png"><img alt="../../_images/how-to-create-project-ssh-light.png" class="align-center only-light" src="../../_images/how-to-create-project-ssh-light.png" style="width: 900px;" />
@@ -697,8 +698,8 @@ confirm the server ID and enter your password
 (you will only need to do this once).</p>
 </div>
 <input id="sd-tab-item-5" name="sd-tab-set-2" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-5">
-Python API</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-5-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-5">
+Python API</label><div class="sd-tab-content docutils" id="sd-tab-item-5-content">
 <p>The <code class="docutils literal notranslate"><span class="pre">connection_method</span></code> configuration must be set to <code class="docutils literal notranslate"><span class="pre">&quot;ssh&quot;</span></code>
 to use the SSH protocol for data transfers.</p>
 <p>Enter the <code class="docutils literal notranslate"><span class="pre">central_path</span></code>, <code class="docutils literal notranslate"><span class="pre">central_host_id</span></code> and
@@ -723,8 +724,8 @@ only need to do this once).</p>
 </div>
 </div>
 </section>
-<section id="connecting-to-central-storage-through-google-drive">
-<span id="new-project-gdrive"></span><h3>Connecting to central storage through Google Drive<a class="headerlink" href="#connecting-to-central-storage-through-google-drive" title="Link to this heading">#</a></h3>
+<section id="new-project-gdrive">
+<span id="connecting-to-central-storage-through-google-drive"></span><h3>Connecting to central storage through Google Drive<a class="headerlink" href="#new-project-gdrive" title="Link to this heading">#</a></h3>
 <p>The following details control the transfer of data to <a class="reference external" href="https://drive.google.com">Google Drive</a>:</p>
 <ol class="arabic simple">
 <li><p><strong>gdrive root folder id:</strong> This is the Google Drive ID of the root folder to connect to.
@@ -758,8 +759,8 @@ the <strong>project name</strong>, it will be automatically included.</p>
 </div>
 </details><div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-6" name="sd-tab-set-3" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-6">
-Graphical Interface</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-6-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-6">
+Graphical Interface</label><div class="sd-tab-content docutils" id="sd-tab-item-6-content">
 <a class="only-dark reference internal image-reference" href="../../_images/how-to-create-project-gdrive-dark.png"><img alt="../../_images/how-to-create-project-gdrive-dark.png" class="align-center only-dark" src="../../_images/how-to-create-project-gdrive-dark.png" style="width: 900px;" />
 </a>
 <a class="only-light reference internal image-reference" href="../../_images/how-to-create-project-gdrive-light.png"><img alt="../../_images/how-to-create-project-gdrive-light.png" class="align-center only-light" src="../../_images/how-to-create-project-gdrive-light.png" style="width: 900px;" />
@@ -779,8 +780,8 @@ client secret and then authenticate via a browser.</p>
 instructions will be provided for browserless connection set up.</p>
 </div>
 <input id="sd-tab-item-7" name="sd-tab-set-3" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-7">
-Python API</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-7-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-7">
+Python API</label><div class="sd-tab-content docutils" id="sd-tab-item-7-content">
 <p>The <code class="docutils literal notranslate"><span class="pre">connection_method</span></code> configuration must be set to <code class="docutils literal notranslate"><span class="pre">&quot;gdrive&quot;</span></code>
 to use the Google Drive for data transfers.</p>
 <p>Enter the <code class="docutils literal notranslate"><span class="pre">central_path</span></code>, <code class="docutils literal notranslate"><span class="pre">gdrive_root_folder_id</span></code> and
@@ -806,8 +807,8 @@ instructions will be provided for browserless connection set up.</p>
 </div>
 </div>
 </section>
-<section id="connecting-to-central-storage-through-aws-s3-bucket">
-<span id="new-project-aws"></span><h3>Connecting to central storage through AWS S3 Bucket<a class="headerlink" href="#connecting-to-central-storage-through-aws-s3-bucket" title="Link to this heading">#</a></h3>
+<section id="new-project-aws">
+<span id="connecting-to-central-storage-through-aws-s3-bucket"></span><h3>Connecting to central storage through AWS S3 Bucket<a class="headerlink" href="#new-project-aws" title="Link to this heading">#</a></h3>
 <p>The following details are required to connect to an AWS S3 Bucket:</p>
 <ol class="arabic simple">
 <li><p><strong>aws access key id:</strong> This is the access key ID that allows you to connect to AWS buckets and can be set up through the AWS website.
@@ -839,8 +840,8 @@ the <strong>project name</strong>, it will be automatically included.</p>
 </div>
 </details><div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-8" name="sd-tab-set-4" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-8">
-Graphical Interface</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-8-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="gui" for="sd-tab-item-8">
+Graphical Interface</label><div class="sd-tab-content docutils" id="sd-tab-item-8-content">
 <a class="only-dark reference internal image-reference" href="../../_images/how-to-create-project-aws-dark.png"><img alt="../../_images/how-to-create-project-aws-dark.png" class="align-center only-dark" src="../../_images/how-to-create-project-aws-dark.png" style="width: 900px;" />
 </a>
 <a class="only-light reference internal image-reference" href="../../_images/how-to-create-project-aws-light.png"><img alt="../../_images/how-to-create-project-aws-light.png" class="align-center only-light" src="../../_images/how-to-create-project-aws-light.png" style="width: 900px;" />
@@ -857,8 +858,8 @@ can be input exactly the
 start the setup, you will be required to enter your <code class="docutils literal notranslate"><span class="pre">AWS</span> <span class="pre">Secret</span> <span class="pre">Access</span> <span class="pre">Key</span></code>.</p>
 </div>
 <input id="sd-tab-item-9" name="sd-tab-set-4" type="radio">
-<label class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-9">
-Python API</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-9-content" class="sd-tab-label" data-sync-group="tab" data-sync-id="python" for="sd-tab-item-9">
+Python API</label><div class="sd-tab-content docutils" id="sd-tab-item-9-content">
 <p>The <code class="docutils literal notranslate"><span class="pre">connection_method</span></code> configuration must be set to <code class="docutils literal notranslate"><span class="pre">&quot;aws&quot;</span></code>
 to use the AWS for data transfers.</p>
 <p>Enter the <code class="docutils literal notranslate"><span class="pre">central_path</span></code>, <code class="docutils literal notranslate"><span class="pre">aws_access_key_id</span></code> and
@@ -883,8 +884,8 @@ to use the AWS for data transfers.</p>
 </section>
 </section>
 </section>
-<section class="tex2jax_ignore mathjax_ignore" id="encrypting-your-connection-credentials">
-<span id="password-protection"></span><h1>Encrypting your connection credentials<a class="headerlink" href="#encrypting-your-connection-credentials" title="Link to this heading">#</a></h1>
+<section class="tex2jax_ignore mathjax_ignore" id="password-protection">
+<span id="encrypting-your-connection-credentials"></span><h1>Encrypting your connection credentials<a class="headerlink" href="#password-protection" title="Link to this heading">#</a></h1>
 <p>Datashuttle uses <a class="reference external" href="https://rclone.org/">RClone</a> for all data transfers.
 RClone stores connection credentials in a
 local configuration file that, by default, is not encrypted.</p>
@@ -903,8 +904,8 @@ anyone with access to the machine user account will be able to decrypt the Rclon
 need to be running in PowerShell, and on Linux you will need <code class="docutils literal notranslate"><span class="pre">pass</span></code> package installed.</p>
 <div class="sd-tab-set docutils">
 <input checked="checked" id="sd-tab-item-10" name="sd-tab-set-5" type="radio">
-<label class="sd-tab-label" for="sd-tab-item-10">
-Windows</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-10-content" class="sd-tab-label" for="sd-tab-item-10">
+Windows</label><div class="sd-tab-content docutils" id="sd-tab-item-10-content">
 <p>On Windows, the PowerShell <code class="docutils literal notranslate"><span class="pre">PSCredential</span></code> system to encrypt the RClone config file.</p>
 <ul class="simple">
 <li><p>A random password is generated and stored as a <code class="docutils literal notranslate"><span class="pre">.clixml</span></code> credential file.</p></li>
@@ -914,8 +915,8 @@ Windows</label><div class="sd-tab-content docutils">
 <p>When encryption is enabled, RClone automatically retrieves the password from the PSCredential store whenever it runs.</p>
 </div>
 <input id="sd-tab-item-11" name="sd-tab-set-5" type="radio">
-<label class="sd-tab-label" for="sd-tab-item-11">
-macOS</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-11-content" class="sd-tab-label" for="sd-tab-item-11">
+macOS</label><div class="sd-tab-content docutils" id="sd-tab-item-11-content">
 <p>On macOS, the built-in Keychain via the <code class="docutils literal notranslate"><span class="pre">security</span></code> command-line tool is used.</p>
 <ul class="simple">
 <li><p>A random password is generated using <code class="docutils literal notranslate"><span class="pre">openssl</span> <span class="pre">rand</span> <span class="pre">-base64</span> <span class="pre">40</span></code>.</p></li>
@@ -926,8 +927,8 @@ macOS</label><div class="sd-tab-content docutils">
 Once approved, RClone will automatically retrieve the key when needed.</p>
 </div>
 <input id="sd-tab-item-12" name="sd-tab-set-5" type="radio">
-<label class="sd-tab-label" for="sd-tab-item-12">
-Linux</label><div class="sd-tab-content docutils">
+<label aria-controls="sd-tab-item-12-content" class="sd-tab-label" for="sd-tab-item-12">
+Linux</label><div class="sd-tab-content docutils" id="sd-tab-item-12-content">
 <p>On Linux, the <code class="docutils literal notranslate"><span class="pre">pass</span></code> package is used to manage the encryption. You can install it with:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>pass
 </pre></div>
@@ -967,7 +968,7 @@ Linux</label><div class="sd-tab-content docutils">
             
             
               
-                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
@@ -981,15 +982,15 @@ Linux</label><div class="sd-tab-content docutils">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Set up a project</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#set-up-a-project-for-transfer">Set up a project for transfer</a><ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-central-storage-through-a-mounted-drive">Connecting to central storage through a mounted drive</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-central-storage-through-ssh">Connecting to central storage through SSH</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-central-storage-through-google-drive">Connecting to central storage through Google Drive</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#connecting-to-central-storage-through-aws-s3-bucket">Connecting to central storage through AWS S3 Bucket</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#new-project-mounted-drive">Connecting to central storage through a mounted drive</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#new-project-ssh">Connecting to central storage through SSH</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#new-project-gdrive">Connecting to central storage through Google Drive</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#new-project-aws">Connecting to central storage through AWS S3 Bucket</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#encrypting-your-connection-credentials">Encrypting your connection credentials</a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#password-protection">Encrypting your connection credentials</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#removing-encryption">Removing encryption</a></li>
 </ul>
 </li>
@@ -1010,8 +1011,8 @@ Linux</label><div class="sd-tab-content docutils">
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=18bd87630a240e9c25be"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=18bd87630a240e9c25be"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1019,13 +1020,13 @@ Linux</label><div class="sd-tab-content docutils">
     <div class="footer-items__start">
       
         <div class="footer-item"><p class="sphinx-version">
-Created using <a href="https://sphinx-doc.org/">Sphinx</a> 9.1.0.
+Created using <a href="https://sphinx-doc.org/">Sphinx</a> 9.2.0.
 <br/>
 </p>
 <p class="theme-version">
 Built with the
 <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a>
-0.23.0.
+0.24.0.
 </p></div>
       
     </div>
